@@ -1,0 +1,85 @@
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa; 
+    color: #555;
+}
+
+header {
+    background-color: #4dd0e1; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main.kids-collection {
+    padding: 20px;
+}
+
+.category {
+    margin-bottom: 30px;
+}
+
+.category h2 {
+    border-bottom: 2px solid #26c6da;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-item {
+    background-color: white;
+    border: 1px solid #b2ebf2;
+    padding: 15px;
+    border-radius: 8px; 
+    text-align: center;
+}
+
+.product-item img {
+    max-width: 250px;
+    height: 320px;
+    margin-bottom: 10px;
+}
+
+.product-item h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 1.1em; 
+}
+
+.product-item .price {
+    color: #ff8a65; 
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-item button {
+    background-color: #ff8a65; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px; 
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.product-item button:hover {
+    background-color: #f4511e; 
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #4dd0e1; 
+    color: white;
+    bottom: 0;
+    width: 100%;
+}
+
